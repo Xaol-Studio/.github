@@ -47,6 +47,13 @@ Each system below is deployed and functional directly in your browser with zero 
 
 ---
 
+### Open-Source & Public Frameworks
+
+- **[`pyme-manager-core`](https://github.com/Xaol-Studio/pyme-manager-core):** Deterministic TypeScript & SQL engine for retail inventory, multi-tier pricing, Anexo 20 tax formulas, and transactional POS cart state machines with native CI/CD.
+- **[`xaol-website`](https://github.com/Xaol-Studio/xaol-website):** Production edge-deployed web platform and client demonstrators with 100/100 Lighthouse performance.
+
+---
+
 ### Engineering Principles & Delivery Standards
 
 1. **Performance by Default:** We reject bloated client-side bundles. Our user interfaces achieve 100/100 Lighthouse performance metrics, ensuring fast loading even on congested 3G/4G cellular connections.
