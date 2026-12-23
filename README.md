@@ -16,9 +16,9 @@
 
 ### About XAOL Studio
 
-**XAOL Software Studio** is an independent software engineering practice founded by computer science and informatics engineers from the **National Autonomous University of Mexico (UNAM)**.
+**XAOL Software Studio** is an independent software engineering practice founded by **Ian Miguel Delgado Huitrón** (UNAM Informatics) and supported by a curated network of project-based engineering collaborators.
 
-We specialize in solving operational bottlenecks where generic off-the-shelf software fails. We do not sell bloated CMS templates; we design and deliver **deterministic, lightweight, and transactional software systems** tailored to real business operations in Mexico and Latin America.
+We specialize in solving operational bottlenecks where generic off-the-shelf software fails. We do not sell bloated CMS templates; we design and deliver **lightweight, relational, and transactional software systems** tailored to real business operations in Mexico and Latin America.
 
 ---
 
@@ -49,15 +49,15 @@ Each system below is deployed and functional directly in your browser with zero 
 
 ### Open-Source & Public Frameworks
 
-- **[`pyme-manager-core`](https://github.com/Xaol-Studio/pyme-manager-core):** Deterministic TypeScript & SQL engine for retail inventory, multi-tier pricing, Anexo 20 tax formulas, and transactional POS cart state machines with native CI/CD.
-- **[`xaol-website`](https://github.com/Xaol-Studio/xaol-website):** Production edge-deployed web platform and client demonstrators with 100/100 Lighthouse performance.
+- **[`pyme-manager-core`](https://github.com/Xaol-Studio/pyme-manager-core)** [![CI](https://github.com/Xaol-Studio/pyme-manager-core/actions/workflows/ci.yml/badge.svg)](https://github.com/Xaol-Studio/pyme-manager-core/actions/workflows/ci.yml): TypeScript & SQL core engine for retail inventory, multi-tier pricing, Anexo 20 tax formulas, and transactional POS cart state machines.
+- **[`xaol-website`](https://github.com/Xaol-Studio/xaol-website):** Edge-deployed web platform and interactive product demonstrators built for fast loading on desktop and mobile.
 
 ---
 
 ### Engineering Principles & Delivery Standards
 
-1. **Performance by Default:** We reject bloated client-side bundles. Our user interfaces achieve 100/100 Lighthouse performance metrics, ensuring fast loading even on congested 3G/4G cellular connections.
-2. **Deterministic Data Models:** Our backend architectures enforce strict relational database integrity (ACID compliance, foreign key constraints, proper indexing) to prevent stock mismatches and accounting errors.
+1. **Fast, Lightweight Interfaces:** We avoid bloated client-side bundles so web apps stay responsive even on congested 3G/4G cellular connections.
+2. **Strict Relational Integrity:** Our backend architectures enforce strict relational database integrity (ACID compliance, foreign key constraints, proper indexing) to prevent stock mismatches and accounting errors.
 3. **Privacy & Security First:** Financial and sensitive client data is processed client-side or on dedicated secure infrastructure with strict role-based access control.
 4. **Contractual & Commercial Certainty:**
    - Every engagement is governed by a legally binding **Software Services Contract** (*Contrato de Prestación de Servicios*).
@@ -69,10 +69,10 @@ Each system below is deployed and functional directly in your browser with zero 
 
 ### Engineering Leadership
 
-- **Ian Miguel Delgado Huitrón** ([@iamhuitron](https://github.com/iamhuitron)) — Co-Founder & Technical Lead  
+- **Ian Miguel Delgado Huitrón** ([@iamhuitron](https://github.com/iamhuitron)) — Founder & Principal Software Engineer  
   *Informatics at UNAM (FES Cuautitlán) · Google Student Ambassador 2026 · Specialized in Fiscal Computing, Systems Architecture, and Client-Side Optimization.*
-- **Engineering Associates & Partners**  
-  *Informatics & Computer Science alumni from UNAM specialized in database design, backend infrastructure, and frontend architecture.*
+- **Project-Based Engineering Collaborators**  
+  *External developers engaged per project under commission and milestone agreements for backend, database, and UI delivery.*
 
 ---
 

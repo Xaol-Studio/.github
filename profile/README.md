@@ -21,7 +21,7 @@
 
 ### `01` · About XAOL Studio
 
-**XAOL Software Studio** is an independent software engineering practice founded by computer science and informatics engineers from the **National Autonomous University of Mexico (UNAM)**.
+**XAOL Software Studio** is an independent software engineering practice founded by **Ian Miguel Delgado Huitrón** (UNAM Informatics) and supported by a curated network of project-based engineering collaborators.
 
 We specialize in solving operational bottlenecks where generic off-the-shelf software fails. We do not sell bloated CMS templates; we design and deliver **deterministic, lightweight, and transactional software systems** tailored to real business operations in Mexico and Latin America.
 
@@ -83,10 +83,10 @@ Each system below is deployed at the edge and functional directly in your browse
 
 ### `06` · Engineering Leadership
 
-- **Ian Miguel Delgado Huitrón** ([@iamhuitron](https://github.com/iamhuitron)) — Co-Founder & Technical Lead  
+- **Ian Miguel Delgado Huitrón** ([@iamhuitron](https://github.com/iamhuitron)) — Founder & Principal Software Engineer  
   *Informatics at UNAM (FES Cuautitlán) · Google Student Ambassador 2026 · Specialized in Fiscal Computing, Data Engineering, Systems Architecture, and Client-Side Optimization.*
-- **Engineering Associates & Partners**  
-  *Informatics & Computer Science alumni from UNAM specialized in database design, backend infrastructure, and frontend architecture.*
+- **Project-Based Engineering Collaborators**  
+  *External developers engaged per project under commission and milestone agreements for backend, database, and UI delivery.*
 
 ---
 
