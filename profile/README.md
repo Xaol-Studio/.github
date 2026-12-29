@@ -10,7 +10,7 @@
 </p>
 
 <p align="left">
-  <a href="https://xaol-website.vercel.app"><img src="https://img.shields.io/badge/PRODUCTION_PLATFORM-xaol--website.vercel.app-B89758?style=for-the-badge&logo=vercel&logoColor=FAF8F5&labelColor=141210" alt="Production Platform" /></a>
+  <a href="https://xaol.iamhuitron.dev"><img src="https://img.shields.io/badge/PRODUCTION_PLATFORM-xaol.iamhuitron.dev-B89758?style=for-the-badge&logo=vercel&logoColor=FAF8F5&labelColor=141210" alt="Production Platform" /></a>
   <a href="https://wa.me/525931269253"><img src="https://img.shields.io/badge/DIRECT_WHATSAPP-+52_593_126_9253-1B3B2B?style=for-the-badge&logo=whatsapp&logoColor=D4B87A&labelColor=141210" alt="WhatsApp Direct" /></a>
   <a href="mailto:xaolstudio@gmail.com"><img src="https://img.shields.io/badge/EMAIL-xaolstudio@gmail.com-611624?style=for-the-badge&logo=gmail&logoColor=FAF8F5&labelColor=141210" alt="Email" /></a>
 </p>
@@ -56,12 +56,12 @@ Each system below is deployed at the edge and functional directly in your browse
 
 | System | Target Industry | Architectural Differentiator | Live Access |
 | :--- | :--- | :--- | :---: |
-| **PyME Manager** | Retail, Hardware, Warehouses | Relational database schema simulator (PostgreSQL / SQLite), instant SKU search, transactional cash register. | [Launch Demo](https://xaol-website.vercel.app/demo/pyme-manager.html) |
-| **CFDI Sentinel** | Accounting & Fiscal Auditing | In-memory CFDI 4.0 XML parser. Zero-knowledge local auditing and $O(1)$ Art. 69-B SAT blacklist detection. | [Launch Demo](https://xaol-website.vercel.app/demo/sat-sentinel.html) |
+| **PyME Manager** | Retail, Hardware, Warehouses | Relational database schema simulator (PostgreSQL / SQLite), instant SKU search, transactional cash register. | [Launch Demo](https://xaol.iamhuitron.dev/demo/pyme-manager.html) |
+| **CFDI Sentinel** | Accounting & Fiscal Auditing | In-memory CFDI 4.0 XML parser. Zero-knowledge local auditing and $O(1)$ Art. 69-B SAT blacklist detection. | [Launch Demo](https://xaol.iamhuitron.dev/demo/sat-sentinel.html) |
 | **MJ Café SaaS** | Specialty Coffee & Hospitality | Mobile pre-order platform, digital 6-stamp loyalty card, and real-time Barista Kitchen Display System (KDS). | [Launch Demo](https://mj-cafe.vercel.app) |
-| **MediCitas Pro** | Clinics & Dental Practices | Mobile-first appointment capture engine with dynamic time-slot allocation and instant WhatsApp dispatch. | [Launch Demo](https://xaol-website.vercel.app/demo/citas-servicios.html) |
-| **AutoQuote Pro** | Auto-parts & Repair Shops | Counter quoting engine with dual wholesale/mechanic pricing tiers and 1-click WhatsApp quote generator. | [Launch Demo](https://xaol-website.vercel.app/demo/cotizador-refaccionaria.html) |
-| **FoodOrder Pro** | Restaurants & Dark Kitchens | Interactive digital menu with table/delivery order builder and direct-to-kitchen WhatsApp payload formatter. | [Launch Demo](https://xaol-website.vercel.app/demo/restaurante-pedidos.html) |
+| **MediCitas Pro** | Clinics & Dental Practices | Mobile-first appointment capture engine with dynamic time-slot allocation and instant WhatsApp dispatch. | [Launch Demo](https://xaol.iamhuitron.dev/demo/citas-servicios.html) |
+| **AutoQuote Pro** | Auto-parts & Repair Shops | Counter quoting engine with dual wholesale/mechanic pricing tiers and 1-click WhatsApp quote generator. | [Launch Demo](https://xaol.iamhuitron.dev/demo/cotizador-refaccionaria.html) |
+| **FoodOrder Pro** | Restaurants & Dark Kitchens | Interactive digital menu with table/delivery order builder and direct-to-kitchen WhatsApp payload formatter. | [Launch Demo](https://xaol.iamhuitron.dev/demo/restaurante-pedidos.html) |
 
 ---
 
@@ -98,7 +98,7 @@ Each system below is deployed at the edge and functional directly in your browse
 
 Whether you are an enterprise looking for a custom internal management tool, a PyME seeking to digitize sales and inventory, or an agency needing a white-label software engineering partner:
 
-- **Official Web Platform:** [https://xaol-website.vercel.app](https://xaol-website.vercel.app)
+- **Official Web Platform:** [https://xaol.iamhuitron.dev](https://xaol.iamhuitron.dev)
 - **Direct WhatsApp (Engineering & Quotes):** [+52 593 126 9253](https://wa.me/525931269253)
 - **Email:** [xaolstudio@gmail.com](mailto:xaolstudio@gmail.com)
 - **Headquarters:** Mexico City & Northern State of Mexico (Cuautitlán Izcalli, Naucalpan, Azcapotzalco). Open to remote engagements across Mexico, LATAM, and US Nearshore.
