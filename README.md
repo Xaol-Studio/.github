@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xaol-Studio/.github/main/assets/banner-github-social-1280x640.png" alt="XAOL Software Studio" width="100%" />
+</p>
+
 # XAOL Software Studio
 
 <p align="left">
